@@ -1,9 +1,8 @@
-
 {
-  "versionCode": 12,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/Valnei97/controle-gastos-updates/releases/download/v1.1.2/app-release.apk",
-  "sha256": "D893379A91D443AEFDE47A26431B1AF9567552CCFBFD6CF869170DC68261644C",
+  "versionCode": 16,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/Valnei97/controle-gastos-updates/releases/download/v1.3.0/app-release.apk",
+  "sha256": "17C6B243EBA899BC3FF85AC5F0436A23495EDE55E715C6D76A6FD8077D73ABC5",
   "mandatory": false,
-  "releaseNotes": "Correções no sistema de atualização automática."
+  "releaseNotes": "Visual novo, widget, calendário colorido, pagar parte do valor, excluir com desfazer e atualizações automáticas pelo GitHub Releases."
 }
